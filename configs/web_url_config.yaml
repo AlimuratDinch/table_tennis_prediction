@@ -1,0 +1,125 @@
+wordworldtennis:
+  wordworldtennis_web_url: https://www.worldtabletennis.com
+
+  tournaments_event_ids:
+    singapore_smash_2026_presented_by_resorts_world_sentosa: "3234"
+    wtt_champions_chongqing_2026_presented_by_aito: "3235"
+    wtt_contender_tunis_2026: "3236"
+    wtt_contender_taiyuan_2026: "3237"
+    wtt_champions_doha_2026: '3231'
+    wtt_feeder_vadodara_2026: '3353'
+    wtt_star_contender_doha_2026: '3232'
+    wtt_contender_muscat_2026: '3251'
+    wtt_feeder_doha_2026: '3354'
+    wtt_feeder_lille_2026: '3355'
+    wtt_feeder_cappadocia_2026: '3266'
+    wtt_star_contender_chennai_2026: '3233'
+    wtt_feeder_dusseldorf_2026: '3267'
+    wtt_feeder_otocec_2026: '3268'
+    wtt_feeder_varazdin_2026: '3356'
+    wtt_feeder_cappadocia_2_2026: '3373'
+    wtt_feeder_havirov_2026: '3270'
+
+    # 2025
+    wtt_star_contender_doha_2025: '3083'
+    wtt_star_contender_muscat_2025: '3084'
+    singapore_smash_2025: '3085'
+    wtt_feeder_doha_2025: '3026'
+    wtt_feeder_dusseldorf_2025: '3020'
+    wtt_feeder_cappadocia_2025: '3030'
+    wtt_champions_chongqing_2025: '3086'
+    wtt_feeder_otocec_2025: '3024'
+    wtt_feeder_otocec_2_2025: '3025'
+    wtt_champions_incheon_2025: '3087'
+    wtt_feeder_havirov_2025: '3069'
+    wtt_contender_taiyuan_2025: '3088'
+    wtt_contender_tunis_2025: '3089'
+    wtt_feeder_manchester_2025: '3023'
+    wtt_feeder_prishtina_2025: '3058'
+    wtt_contender_skopje_2025: '3090'
+    wtt_star_contender_ljubljana_2025: '3091'
+    wtt_contender_zagreb_2025: '3092'
+    united_states_smash_2025: '3082'
+    wtt_contender_lagos_2025: '3121'
+    wtt_contender_buenos_aires_2025: '3175'
+    wtt_star_contender_foz_do_lguacu_2025: '3093'
+    wtt_feeder_spokane_2025: '3177'
+    wtt_champions_yokohama_2025: '3094'
+    wtt_feeder_spokane_2_2025: '3178'
+    wtt_feeder_vientiane_2025: '3131'
+    europe_smash_2025: '3128'
+    wtt_feeder_panagyurishte_2025: '3027'
+    wtt_feeder_olomouc_2025: '3028'
+    wtt_contender_almaty_2025: '3096'
+    wtt_champions_macao_2025: '3097'
+    wtt_feeder_istanbul_2025: '3199'
+    wtt_feeder_cappadocia_2_2025: '3031'
+    china_smash_2025: '3098'
+    wtt_star_contender_london_2025: '3110'
+    wtt_champions_montpellier_2025: '3099'
+    wtt_champions_frankfurt_2025: '3100'
+    wtt_feeder_vila_nova_de_gaia_2025: '3066'
+    wtt_feeder_gdansk_2025: '3191'
+    wtt_star_contender_muscat_2_2025: '3176'
+    wtt_feeder_dusseldorf_2_2025: '3065'
+    wtt_feeder_parma_2025: '3059'
+    wtt_finals_hong_kong_2025: '3112'
+
+    # 2024
+    wtt_finals_men_doha_2023: '2866'
+    wtt_star_contender_doha_2024: '2862'
+    wtt_contender_doha_2024: '2861'
+    wtt_star_contender_goa_2024: '2863'
+    singapore_smash_2024: '2904'
+    wtt_champions_incheon_2024: '2899'
+    saudi_smash_2024: '2932'
+    wtt_contender_rio_de_janeiro_2024: '2867'
+    wtt_contender_taiyuan_2024: '2865'
+    wtt_contender_mendoza_2024: '2934'
+    wtt_champions_chongqing_2024: '2941'
+    wtt_contender_zagreb_2024: '2869'
+    wtt_star_contender_ljubljana_2024: '2870'
+    wtt_contender_lagos_2024: '2868'
+    wtt_contender_tunis_2024: '2871'
+    wtt_star_contender_bangkok_2024: '2900'
+    wtt_contender_lima_2024: '2872'
+    wtt_contender_almaty_2024: '2873'
+    wtt_champions_macao_2024: '2983'
+    china_smash_2024: '2942'
+    wtt_champions_montpellier_2024: '2940'
+    wtt_contender_muscat_2024: '2997'
+    wtt_champions_frankfurt_2024: '2877'
+    wtt_finals_fukuoka_2024: '2947'
+    wtt_feeder_corpus_christi_2024: '2878'
+    wtt_feeder_manchester_2024: '2879'
+    wtt_feeder_beirut_2024: '2893'
+    wtt_feeder_beirut_2_2024: '2894'
+    wtt_feeder_otocec_2024: '2880'
+    wtt_feeder_varazdin_2024: '2882'
+    wtt_feeder_dusseldorf_2024: '2881'
+    wtt_feeder_havirov_2024: '2883'
+    wtt_feeder_cappadocia_2024: '2911'
+    wtt_feeder_olomouc_2024: '2884'
+    wtt_feeder_muscat_2024: '2965'
+    wtt_feeder_panagyurishte_2024: '2885'
+    wtt_feeder_halmstad_2024: '2886'
+    wtt_feeder_doha_2024: '2887'
+    wtt_feeder_cagliari_2024: '2889'
+    wtt_feeder_prishtina_2024: '2964'
+    wtt_feeder_caracas_2024: '2912'
+    wtt_feeder_dusseldorf_2_2024: '2890'
+    wtt_feeder_vila_nova_de_gaia_2024: '2891'
+
+  match_types:
+    man_singles: "TTEMSINGLES"
+    woman_singles: "TTEWSINGLES"
+
+  tournament_stages_number:
+    round_of_32: "R32-"
+    round_of_16: "8FNL"
+    quarter_final: "QFNL"
+    semi_final: "SFNL"
+    final: "FNL-"
+
+results_ittf:
+  players_list_url: "https://results.ittf.link/index.php/ittf-rankings/ittf-ranking-men-singles/list/57"

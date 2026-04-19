@@ -1,0 +1,17 @@
+# Web Scraping
+requests
+beautifulsoup4
+selenium
+
+# Data Manipulation
+pandas
+numpy
+
+# Supabase
+dotenv
+psycopg2
+
+# Linters
+flake8
+black
+isort

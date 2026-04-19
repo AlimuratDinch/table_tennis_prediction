@@ -1,0 +1,15 @@
+[tool.black]
+line-length = 101
+target-version = ["py312"]
+include = '\.pyi?$'
+exclude = '''
+/(
+    \.venv
+  | \.git
+  | __pycache__
+  | build
+  | dist
+  | .*egg-info
+  | notebooks
+)/
+'''
